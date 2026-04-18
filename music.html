@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Late Night Thoughts</title>
+    <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+        color: white;
+        text-align: center;
+         
+    }
+    h1 {
+        margin-top: 50px;
+        font-size: 40px;
+    }
+    h2 {
+        font-size: 22px;
+         color: #cfcfff;
+    }
+    p {
+        font-size: 16px;
+        margin: 20px;
+        line-height: 1.6;
+    }
+    .paragraph {
+      margin: 40px auto;
+      padding: 20px;
+      width: 80%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255,255,255,0.2);
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      border-radius: 12px;
+    }
+     span {
+      color: #bdbdff;
+    }
+     strong {
+      color: #ffffff;
+    }
+
+    em {
+      color: #d6d6ff;
+    }
+    hr {
+        margin: 40px;
+        border: 0;
+        height: 1px;
+        background: rgba(255,255,255,0.2);  
+    }
+    img{
+        width: 220px;
+        margin-top: 15px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+     a {
+      color: #a8a6ff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: white;
+      text-shadow: 0 0 10px #a8a6ff;
+    }
+     button {
+      margin-top: 20px;
+      padding: 12px 18px;
+      font-size: 16px;
+      background: #6c63ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #8a84ff;
+      box-shadow: 0 0 10px #8a84ff;
+    }
+
+
+    </style>
+</head>
+<body>
+    <h1>
+        Late Night Thoughts 🌙</h1>
+    <h2>Night is the only time we truly feel everything…</h2>
+    <div class="paragraph">
+        <p>
+             Sometimes at night everything feels louder.<br>
+      The silence. The memories. The thoughts. <br><br>
+      <strong>Why do we overthink so much...</strong><br><br>
+      <em>“Music taps a different part of the brain. It’s almost like the part of the brain that’s overthinking can’t do that if you’re really into the music and your body is swaying to it”, says Linda Sapadin, a clinical psychologist in Long Island, New York, and author of the book “Overcoming Your Procrastination: Advice for 6 Personality Styles.”</em>
+
+        </p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlWdUBMjAg0hZzYxaoFFYm4oCWT8ltyy5JvA&s" alt="late nights">
+        <p>
+            Yes it's music. Music takes you to a world where you can be the main character. It is something we all need to feel once in a while.
+<br><br><span>
+Music will always help us
+</span>
+        </p>
+        <button onclick="moodCheck()">Tell me how you feel 💭</button>
+        <p style="margin-top: 25px;">
+            Read:
+            <a href="https://www.tmh.org/healthy-living/blogs/healthy-living/how-music-affects-you" target="_blank">
+                How Music Affects Your Mind
+                <br><br>
+
+                <a href="https://www.youtube.com/watch?v=i_yLpCLMaKk" target="_blank">
+            My favorite song 🎧
+        </a>
+            </a>
+        </p>
+    </div>
+    <hr>
+    <p>
+        Coded By Farahnaz Farzami <br>
+       
+    </p>
+    <script>
+        function moodCheck() {
+            let mood = prompt("How are you feeling tonight?");
+            mood = mood.toLowerCase().trim();
+            if (mood.includes("sad") || mood.includes("lonely")) {
+              alert("nights feel heavier when you’re like this… but you’re not alone ");
+
+            }
+            else if (mood.includes("happy")) {
+                alert("Nice, keep up the good work 😉");
+            }
+            else if (mood.includes("tired")) {
+                 alert("Your mind needs rest, not more pressure.");
+            }
+           else {
+  alert("Hmm… I’m not sure how to read that mood, but I hope my favorite song treats you gently 👇 ");
+}
+        }
+    
+
+    </script>
+</body>
+</html>
